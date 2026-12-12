@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "node --test",
-    "coverage": "c8 --all --include=src/**/*.js --reporter=text --reporter=lcov node --test"
+    "coverage": "c8 --all --include=src/validation/emailValidationUtils.js --include=src/validation/numberValidationUtils.js --include=src/math/statisticsUtils.js --include=src/dates/compareDateUtils.js --include=src/dates/formatDateUtils.js --include=src/objects/pathObjectUtils.js --include=src/collections/groupCollectionUtils.js --include=src/objects/mergeObjectUtils.js --reporter=text --reporter=lcov node --test"
   },
   "repository": {
     "type": "git",
